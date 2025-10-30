@@ -1,35 +1,17 @@
-import Image from "next/image";
+"use client";
 import Hero from "./componentes/Hero";
+
+import Header from "./componentes/Header";
+
+
 //. carpeta donde estoy parado
 
 // Esta es la función principal de la página de inicio. Next.js muestra esto en la ruta "/"
 export default function Home() {
   return (
     <>
-      {/* Encabezado principal del sitio */}
-      <header className="site-header">
-        {/* Barra de navegación dentro del encabezado */}
-        <nav className="container nav">
-          {/* Aquí va el logo o nombre de la marca */}
-          <a className="brand">LOGO</a>
+    <Header showLoginButton={true} />
 
-          {/* Lista del menú de navegación */}
-          <ul className="menu">
-            <li>
-              <a>CARACTERISTICAS</a>
-            </li>
-            <li>
-              <a>PRECIOS</a>
-            </li>
-            <li>
-              <a>FAQ</a>
-            </li>
-            <li>
-              <a>COMENZAR</a>
-            </li>
-          </ul>
-        </nav>
-      </header>
 
       {/* Contenido principal del sitio */}
       <main className="container">
