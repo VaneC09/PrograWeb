@@ -1,7 +1,7 @@
 "use client";
-import Hero from "./componentes/Hero";
+import Hero from "../componentes/Hero";
 
-import Header from "./componentes/Header";
+import Header from "../componentes/Header";
 
 
 //. carpeta donde estoy parado
@@ -10,6 +10,7 @@ import Header from "./componentes/Header";
 export default function Home() {
   return (
     <>
+    {console.log("NODE_ENV", process.env.NODE_ENV)}
     <Header showLoginButton={true} />
 
 
